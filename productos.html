@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos | ANANDA</title>
+  <link rel="stylesheet" href="estilos 2.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">ANANDA</a>
+      <ul class="nav-links">
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html" class="activo">Productos</a></li>
+        <li><a href="categorias.html">Categorías</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <h1 class="titulo-seccion">Todos los Productos</h1>
+
+    <section class="filtros">
+      <h2>Filtrar por:</h2>
+      <form class="form-filtros">
+        <select>
+          <option disabled selected>Tipo de piel</option>
+          <option>Sensible</option>
+          <option>Mixta</option>
+          <option>Grasa</option>
+          <option>Seca</option>
+        </select>
+        <select>
+          <option disabled selected>Marca</option>
+          <option>Cerave</option>
+          <option>La Roche-Posay</option>
+          <option>Eucerin</option>
+        </select>
+        <select>
+          <option disabled selected>Precio</option>
+          <option>Menos de 50 Bs</option>
+          <option>50 - 100 Bs</option>
+          <option>Más de 100 Bs</option>
+        </select>
+        <select>
+          <option disabled selected>Ingredientes</option>
+          <option>Niacinamida</option>
+          <option>Ácido Salicílico</option>
+          <option>Ácido Hialurónico</option>
+        </select>
+        <button type="submit">Aplicar</button>
+      </form>
+    </section>
+
+    <section class="productos">
+      <h2>Productos más vendidos</h2>
+      <div class="grid-productos">
+        <article class="card">
+          <img src="img/Gel de limpieza suave.jpg" alt="Gel limpiador facial">
+          <h3>Gel de limpieza suave</h3>
+          <p>Ideal para piel sensible y propensa al acné.</p>
+          <span class="precio">85 Bs</span>
+        </article>
+        <article class="card">
+          <img src="img/prtector solar.jpg" alt="Protector solar">
+          <h3>Protector solar SPF50</h3>
+          <p>Textura ligera, no comedogénico.</p>
+          <span class="precio">120 Bs</span>
+        </article>
+        <article class="card">
+          <img src="img/Hidratante facial ligera.jpg" alt="Hidratante facial">
+          <h3>Hidratante facial ligera</h3>
+          <p>Con ácido hialurónico y niacinamida.</p>
+          <span class="precio">95 Bs</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="ofertas">
+      <h2>Ofertas y promociones</h2>
+      <div class="grid-productos">
+        <article class="card oferta">
+          <img src="img/serumVitaminaC.jpg" alt="Serum facial">
+          <h3>Serum de vitamina C</h3>
+          <p>Promoción: 2x1 hasta el 15 de junio</p>
+          <span class="precio">60 Bs</span>
+        </article>
+        <article class="card oferta">
+          <img src="img/Kit cuidado facial completo.jpg" alt="Kit cuidado facial">
+          <h3>Kit cuidado facial completo</h3>
+          <p>Descuento del 20% por tiempo limitado</p>
+          <span class="precio">150 Bs</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

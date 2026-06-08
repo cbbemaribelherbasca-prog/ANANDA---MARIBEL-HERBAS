@@ -1,0 +1,124 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #ffe6f0; /* fondo rosado suave */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Menú superior */
+header {
+  background: #f8c1d7;
+  box-shadow: 0 2px 8px rgba(214, 51, 108, 0.3);
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+.menu ul li {
+  margin: 0 20px;
+}
+
+.menu ul li a {
+  color: #8b2d4b;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu ul li a:hover,
+.menu ul li a:focus {
+  background-color: #d6336c;
+  color: white;
+  outline: none;
+}
+
+/* Contenedor principal centrado */
+.contact-container {
+  background: #fff0f6;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2);
+  width: 100%;
+  max-width: 400px;
+  margin: 40px auto;
+  flex-grow: 1;
+}
+
+h2 {
+  color: #d6336c;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+label {
+  display: block;
+  color: #a83263;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  border: 2px solid #f4a6c4;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  border-color: #d6336c;
+  outline: none;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #d6336c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background: #b12a57;
+}
+
+@media (max-width: 420px) {
+  .contact-container {
+    padding: 30px 20px;
+  }
+
+  .menu ul li {
+    margin: 0 12px;
+  }
+}

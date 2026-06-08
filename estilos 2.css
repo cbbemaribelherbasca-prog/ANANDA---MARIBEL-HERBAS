@@ -1,0 +1,688 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.img-producto{
+  min-height: 95.5px;
+  min-width: 175px;
+}
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+}
+
+.logo {
+  color: #e55b9e;
+  font-size: 1.8rem;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #e55b9e;
+}
+
+.banner {
+  background-color: #ffd5e5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 10%;
+  flex-wrap: wrap;
+}
+
+.banner-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #cc3366;
+}
+
+.banner-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #e55b9e;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #cc3366;
+}
+
+.destacados, .categorias-rapidas {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.destacados h2, .categorias-rapidas h2 {
+  color: #cc3366;
+  margin-bottom: 30px;
+}
+
+.productos {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.producto {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 200px;
+  text-align: center;
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.categorias {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.categorias a {
+  background-color: #ffebf2;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: #cc3366;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.categorias a:hover {
+  background-color: #ffc6d9;
+}
+
+footer {
+  background-color: #ffe6ee;
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  margin-top: 40px;
+}
+
+
+/* Contenedor principal centrado */
+.contact-container {
+  background: #fff0f6;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2);
+  width: 100%;
+  max-width: 400px;
+  margin: 40px auto;
+  flex-grow: 1;
+}
+
+h2 {
+  color: #d6336c;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+label {
+  display: block;
+  color: #a83263;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  border: 2px solid #f4a6c4;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  border-color: #d6336c;
+  outline: none;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #d6336c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background: #b12a57;
+}
+
+@media (max-width: 420px) {
+  .contact-container {
+    padding: 30px 20px;
+  }
+
+  .menu ul li {
+    margin: 0 12px;
+  }
+}
+
+
+
+//////
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff9f9;
+  color: #444;
+}
+
+header {
+  background-color: #ffe6eb;
+  padding: 1rem 2rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #d36b8b;
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.menu li a.activo {
+  color: #d36b8b;
+  border-bottom: 2px solid #d36b8b;
+}
+
+main.contenedor-nosotros {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+section h2 {
+  color: #b85c79;
+  margin-bottom: 0.5rem;
+}
+
+ul {
+  padding-left: 1.5rem;
+}
+
+.galeria-equipo {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.galeria-equipo img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 10px;
+}
+
+.filosofia-texto {
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+footer {
+  background-color: #fcd6de;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+
+
+///
+
+
+
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #fffafc;
+  color: #333;
+}
+
+header {
+  background-color: #ffe9f0;
+  padding: 10px 20px;
+  border-bottom: 1px solid #e2c5d3;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #c06684;
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a.activo,
+.nav-links a:hover {
+  color: #c06684;
+}
+
+main.contenedor {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.titulo-seccion {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #c06684;
+}
+
+.filtros h2 {
+  margin-bottom: 10px;
+}
+
+.form-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.form-filtros select,
+.form-filtros button {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.productos,
+.ofertas {
+  margin-bottom: 50px;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #e3d4dc;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  transition: box-shadow 0.3s;
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  color: #c06684;
+}
+
+.card p {
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.precio {
+  font-weight: bold;
+  color: #333;
+}
+
+.oferta {
+  border: 2px dashed #f794c2;
+}
+
+footer {
+  text-align: center;
+  background-color: #ffe9f0;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 40px;
+}/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #fffafc;
+  color: #333;
+}
+
+header {
+  background-color: #ffe9f0;
+  padding: 10px 20px;
+  border-bottom: 1px solid #e2c5d3;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #c06684;
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a.activo,
+.nav-links a:hover {
+  color: #c06684;
+}
+
+main.contenedor {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.titulo-seccion {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #c06684;
+}
+
+.filtros h2 {
+  margin-bottom: 10px;
+}
+
+.form-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.form-filtros select,
+.form-filtros button {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.productos,
+.ofertas {
+  margin-bottom: 50px;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #e3d4dc;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  transition: box-shadow 0.3s;
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  color: #c06684;
+}
+
+.card p {
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.precio {
+  font-weight: bold;
+  color: #333;
+}
+
+.oferta {
+  border: 2px dashed #f794c2;
+}
+
+footer {
+  text-align: center;
+  background-color: #ffe9f0;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 40px;
+}
+
+
+///
+
+
+/* General */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffafc;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background-color: #ffe4ed;
+  padding: 1.2rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #cc3a78;
+}
+
+.nav a {
+  margin-left: 1.2rem;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.nav a:hover,
+.nav .activo {
+  color: #cc3a78;
+  border-bottom: 2px solid #cc3a78;
+}
+
+/* Hero de categoría */
+.hero-categorias {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+  background: linear-gradient(to bottom, #fff0f5, #fff);
+}
+
+.hero-categorias h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  color: #cc3a78;
+}
+
+.hero-categorias p {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* Categorías */
+.categorias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.categoria-box {
+  background-color: #fff;
+  border: 2px solid #fbd6e4;
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: transform 0.3s;
+}
+
+.categoria-box:hover {
+  transform: scale(1.03);
+}
+
+.categoria-box h2 {
+  color: #cc3a78;
+  margin-bottom: 0.5rem;
+}
+
+.categoria-box p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+.footer {
+  background-color: #ffe4ed;
+  text-align: center;
+  padding: 1rem;
+  color: #333;
+  font-size: 0.9rem;
+}
